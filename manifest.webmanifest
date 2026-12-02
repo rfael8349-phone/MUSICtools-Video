@@ -1,0 +1,19 @@
+{
+  "name": "MUSICtools Video",
+  "short_name": "MUSICtools Video",
+  "description": "Estudio independiente de grabación y edición audiovisual.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#10151a",
+  "theme_color": "#10151a",
+  "icons": [
+    {
+      "src": "assets/mascot.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
