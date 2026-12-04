@@ -18,3 +18,7 @@ This is a browser-based port. Available cameras, lenses, resolutions, frame rate
 
 ## Origin
 The Video Studio JavaScript and CSS are copied from the main branch of MUSICtools DAW as the V1.0 baseline. The DAW repository is not modified by this extraction.
+
+## Product direction: AI video and original animation
+
+A proposed roadmap for prompt-assisted storyboards, original AI-generated video scenes, provider integrations and timeline editing is documented in [docs/AI-VIDEO-GENERATION-ROADMAP.md](docs/AI-VIDEO-GENERATION-ROADMAP.md). These capabilities are planned, not implemented in the current V1.0 port.
